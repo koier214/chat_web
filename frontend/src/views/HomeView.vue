@@ -22,7 +22,7 @@ onMounted(checkConnection)
     <span class="eyebrow">OUR LITTLE STORY</span>
     <h1>让每个平常，<br />都有被记住的地方。</h1>
     <p>文字、照片，还有那些不想忘记的片刻。<br />这里将是我们一起搭建的小小收藏夹。</p>
-    <RouterLink to="/login"><el-button type="primary" size="large">进入登录</el-button></RouterLink>
+    <RouterLink to="/login"><el-button type="primary" size="large">进入小笨小窝</el-button></RouterLink>
   </section>
   <section class="content-grid" aria-label="项目当前状态">
     <article class="surface">
